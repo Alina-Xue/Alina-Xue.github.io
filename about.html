@@ -21,9 +21,14 @@
 
 </aside>
 <main>
-<img class="doodle" src="images/hand/about-desk.png" alt="Hand-drawn doodle: a notebook with a pen and a bookmark ribbon, beside a steaming cup of milk tea with a lid" width="1034" height="832"><style>.me{width:220px;height:auto;display:block;border:1.5px solid #1d1d1d;border-radius:14px;margin:0 0 26px}@media(max-width:820px){.me{width:180px}}</style>
+<style>
+.ahead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:0 0 -6px clamp(0px,14%,170px)}
+.ahead .me{width:200px;height:auto;display:block;border:1.5px solid #1d1d1d;border-radius:14px;flex:none}
+.ahead .doodle{margin:0;width:min(260px,45%)}
+@media(max-width:820px){.ahead{margin-left:0;align-items:center}.ahead .me{width:150px}.ahead .doodle{width:min(170px,45%)}}
+</style>
+<div class="ahead"><img class="me" src="images/alina.jpg" alt="Photo of Alina Xue in a graduation gown, holding blue hydrangeas, on the Vanderbilt campus" width="640" height="706"><img class="doodle" src="images/hand/about-desk.png" alt="Hand-drawn doodle: a notebook with a pen and a bookmark ribbon, beside a steaming cup of milk tea with a lid" width="1034" height="832"></div>
 <div class="text">
-<img class="me" src="images/alina.jpg" alt="Photo of Alina Xue in a graduation gown, holding blue hydrangeas, on the Vanderbilt campus" width="640" height="706">
 <p>Hi, I’m Yuhan (Alina) Xue.</p>
 <p>I’m a computer science student at Vanderbilt University, minoring in data science. I study how AI shapes the way people think and learn, and I design interactive systems that strengthen human thinking rather than substitute for it.</p>
 <p>My research asks two connected questions. How can we measure whether AI is actually supporting learning, rather than just producing correct answers? And how can we design AI-mediated experiences, especially for young learners, that keep people in charge of their own thinking?</p>
