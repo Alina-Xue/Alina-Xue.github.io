@@ -33,3 +33,13 @@ main{position:relative;display:flex;flex-direction:column}
  .arrow{display:none}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.mode{margin-top:22px;align-self:flex-start;background:none;border:0;padding:2px 0;font:13px Inter,system-ui,sans-serif;color:var(--faint);cursor:pointer}
+.mode:hover{color:var(--ink)}
+html[data-theme=dark]{color-scheme:dark;--ink:#ececec;--soft:#a9a9a9;--faint:#7c7c7c;--line:#2a2a2a}
+html[data-theme=dark] body{background:#141414}
+html[data-theme=dark] .text{color:#d9d9d9}
+html[data-theme=dark] .logo img,html[data-theme=dark] .menu img.hw,html[data-theme=dark] img.ht,html[data-theme=dark] img.doodle,html[data-theme=dark] .art img{filter:invert(1) brightness(.93)}
+html[data-theme=dark] .shot,html[data-theme=dark] .me{border-color:#4a4a4a!important}
+html[data-theme=dark] .slides img{border-color:#333}
+html[data-theme=dark] .arrow{background:#2a2a2a;color:#9a9a9a}
+@media(max-width:820px){.mode{margin-top:8px}}

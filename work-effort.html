@@ -12,12 +12,14 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
 <link rel="stylesheet" href="style.css">
+<script>(function(){var m;try{m=localStorage.getItem("theme")}catch(e){}if(!m&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)m="dark";if(m==="dark")document.documentElement.setAttribute("data-theme","dark")})()</script>
 </head>
 <body>
 <div class="page">
 <aside class="side">
 <a class="logo" href="index.html"><img src="images/hand/logo.png" alt="Alina Xue" width="387" height="108"></a>
 <ul class="menu"><li><a href="index.html"><img class="hw" src="images/hand/nav-home.png" alt="home"></a></li><li><a href="about.html"><img class="hw" src="images/hand/nav-about.png" alt="about"></a></li><li><a href="projects.html" aria-current="page"><img class="hw" src="images/hand/nav-works.png" alt="works"></a></li><li><a href="publications.html"><img class="hw" src="images/hand/nav-writing.png" alt="writing"></a></li><li><a href="YuhanXue_CV.pdf"><img class="hw" src="images/hand/nav-cv.png" alt="cv"></a></li></ul>
+<button class="mode" type="button" aria-label="Toggle night mode">night mode</button>
 
 </aside>
 <main>
@@ -26,7 +28,7 @@
 .back{display:inline-block;color:var(--soft);font-size:14px;text-decoration:none;margin:4px 0 26px}
 .back:hover{color:var(--ink)}
 
-.tt{font-family:Gaegu,"Patrick Hand",cursive;font-weight:700;line-height:1.1;display:block;color:#1d1d1d}
+.tt{font-family:Gaegu,"Patrick Hand",cursive;font-weight:700;line-height:1.1;display:block;color:var(--ink)}
 .wd .tt{margin-bottom:12px}
 .wd .ht{height:auto;max-width:100%;display:block;margin-bottom:12px}
 .wd .sub{font-size:17px;color:var(--soft);margin:0 0 22px;line-height:1.6}
@@ -45,5 +47,6 @@
 </div>
 <a class="arrow prev" href="work-review.html" aria-label="Previous page">‹</a>
 <a class="arrow next" href="work-slim.html" aria-label="Next page">›</a>
+<script>(function(){var b=document.querySelector(".mode"),r=document.documentElement;function s(){b.textContent=r.getAttribute("data-theme")==="dark"?"day mode":"night mode"}s();b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");try{localStorage.setItem("theme",d?"light":"dark")}catch(e){}s()})})()</script>
 </body>
 </html>
