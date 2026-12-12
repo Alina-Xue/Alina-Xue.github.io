@@ -43,3 +43,6 @@ html[data-theme=dark] .shot,html[data-theme=dark] .me{border-color:#4a4a4a!impor
 html[data-theme=dark] .slides img{border-color:#333}
 html[data-theme=dark] .arrow{background:#2a2a2a;color:#9a9a9a}
 @media(max-width:820px){.mode{margin-top:8px}}
+.menu .secret img.hw{filter:brightness(0) invert(1)!important;height:40px;margin-top:4px}
+.menu .secret a[aria-current=page]{background-image:none}
+html[data-theme=dark] .menu .secret a[aria-current=page]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='10' viewBox='0 0 60 10'%3E%3Cpath d='M2 6 C8 1 14 1 20 5 S32 9 38 5 S50 1 58 5' fill='none' stroke='%23f2c94c' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E")}
